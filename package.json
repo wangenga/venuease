@@ -22,7 +22,7 @@
     "jspdf-autotable": "^5.0.2",
     "kenya-administrative-divisions": "^0.0.18",
     "leaflet": "^1.9.4",
-    "next": "^15.5.2",
+    "next": "15.5.9",
     "next-auth": "^4.24.11",
     "next-cloudinary": "^6.16.0",
     "purgecss": "^7.0.2",
