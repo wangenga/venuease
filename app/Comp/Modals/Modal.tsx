@@ -58,7 +58,7 @@ const Modal: React.FC<ModalProps> = ({
     }
     return (
         <div className="fixed inset-0 flex items-center justify-center z-[1100] bg-neutral-800/70">
-            <div className="relative w-full h-full md:w-4/6 lg:w-3/6 xl:w-1/3 mx-auto bg-white rounded-lg shadow-lg p-6 lg:h-auto md:h-auto">
+            <div className="relative w-full h-full md:w-4/6 lg:w-3/6 xl:w-1/3 mx-auto bg-white rounded-lg shadow-lg p-4 md:p-6 lg:h-auto md:h-auto max-h-[95vh] overflow-y-auto">
                 {/* Modal Content Animation */}
                 <div className={`
                 translate
@@ -84,7 +84,7 @@ const Modal: React.FC<ModalProps> = ({
                     focus:outline-none">
                     </div>
                 </div>
-            <div className="px-6 pt-6 ">
+            <div className="px-2 pt-6 md:px-6">
                 {/* Close Button */}
                 <button onClick={handleClose} className="absolute flex flex-row  top-4 left-4 text-gray-600 hover:text-gray-900">
                     <IoMdClose size={20} />
@@ -97,7 +97,7 @@ const Modal: React.FC<ModalProps> = ({
                     </div>
                     {/* Footer */}
                     <div className="flex flex-col gap-2 py-6">
-                        <div className="flex flex-row items-center gap-4 w-full">
+                        <div className="flex flex-col sm:flex-row items-center gap-4 w-full">
                         {secondaryAction && secondaryLabel && (
                             <Button
                         outline
