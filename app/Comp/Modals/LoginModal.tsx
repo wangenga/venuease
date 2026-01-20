@@ -73,9 +73,9 @@ const LoginModal = () => {
     );
 
     const bodyContent = (
-        <div className="grid grid-cols-1 md:grid-cols-2 h-full ">
+        <div className="grid grid-cols-1 md:grid-cols-2 md:h-full ">
             {/* Left Side - Everything (Form, Footer, Button) */}
-            <div className="flex flex-col justify-center  md:px-1">
+            <div className="flex flex-col md:justify-center md:px-1 col-span-1 md:col-span-1">
                 <Heading title="Hello, Welcome!" subtitle="Login to your account" />
 
                 <div className="space-y-5 mt-6">
@@ -100,7 +100,7 @@ const LoginModal = () => {
 
             </div>
 
-            {/* Right Side - Image */}
+            {/* Right Side - Image - Hidden on mobile only, visible on tablet+ */}
             <div className="hidden md:block justify-items-end">
                 <img
                     src="/images/login-visual.png"

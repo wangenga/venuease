@@ -57,19 +57,19 @@ const Modal: React.FC<ModalProps> = ({
         return null;
     }
     return (
-        <div className="fixed inset-0 flex items-center justify-center z-[1100] bg-neutral-800/70">
-            <div className="relative w-full h-full md:w-4/6 lg:w-3/6 xl:w-1/3 mx-auto bg-white rounded-lg shadow-lg p-4 md:p-6 lg:h-auto md:h-auto max-h-[95vh] overflow-y-auto">
+        <div className="fixed inset-0 flex items-center justify-center z-[1100] bg-neutral-800/70 p-4 lg:p-0">
+            <div className="relative w-full h-auto md:h-full md:w-4/6 lg:w-3/6 xl:w-1/3 bg-white rounded-lg shadow-lg p-4 md:p-6 lg:h-auto md:h-auto max-h-[95vh] overflow-y-auto">
                 {/* Modal Content Animation */}
                 <div className={`
                 translate
                 duration-400
-                h-full
+                md:h-full
                 ${showModal ? 'translate-y-0' : 'translate-y-full'}
                 ${showModal ? 'opacity-100' : 'opacity-0'}
                 `}>
                     <div className="
                     translate
-                    h-full
+                    md:h-full
                     lg:h-auto
                     md:h-auto
                     border-0
