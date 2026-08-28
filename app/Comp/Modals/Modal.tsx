@@ -58,38 +58,18 @@ const Modal: React.FC<ModalProps> = ({
     }
     return (
         <div className="fixed inset-0 flex items-center justify-center z-[1100] bg-neutral-800/70 p-4 lg:p-0">
-            <div className="relative w-full h-auto md:h-full md:w-4/6 lg:w-3/6 xl:w-1/3 bg-white rounded-lg shadow-lg p-4 md:p-6 lg:h-auto md:h-auto max-h-[95vh] overflow-y-auto">
-                {/* Modal Content Animation */}
+            <div className="relative w-full h-auto md:w-4/6 lg:w-3/6 xl:w-1/3 bg-white rounded-lg shadow-lg p-4 md:p-6 lg:h-auto md:h-auto max-h-[95vh] overflow-y-auto">
                 <div className={`
-                translate
+                px-2 pt-6 md:px-6
+                transition
                 duration-400
-                md:h-full
                 ${showModal ? 'translate-y-0' : 'translate-y-full'}
                 ${showModal ? 'opacity-100' : 'opacity-0'}
                 `}>
-                    <div className="
-                    translate
-                    md:h-full
-                    lg:h-auto
-                    md:h-auto
-                    border-0
-                    rounded-lg
-                    shadow-lg
-                    relative
-                    flex
-                    flex-col
-                    w-full
-                    bg-white
-                    outline-none
-                    focus:outline-none">
-                    </div>
-                </div>
-            <div className="px-2 pt-6 md:px-6">
-                {/* Close Button */}
-                <button onClick={handleClose} className="absolute flex flex-row  top-4 left-4 text-gray-600 hover:text-gray-900">
-                    <IoMdClose size={20} />
-                    
-                </button>
+                    {/* Close Button */}
+                    <button onClick={handleClose} className="absolute flex flex-row  top-4 left-4 text-gray-600 hover:text-gray-900">
+                        <IoMdClose size={20} />
+                    </button>
 
                     {/* Body */}
                     <div className="relative flex-auto">
@@ -116,11 +96,10 @@ const Modal: React.FC<ModalProps> = ({
                     </div>
                     {footer}
                     </div>
-
+                </div>
+            </div>
         </div>
-    </div>
-</div>
-);
+    );
 }
 
 export default Modal
